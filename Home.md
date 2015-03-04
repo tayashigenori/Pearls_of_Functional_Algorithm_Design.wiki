@@ -1,5 +1,5 @@
 # overview
-* https://docs.google.com/presentation/d/10sk9roDXgZtG-Yfr_IrKSuEWlcb9BkLZwqJA_EwByvU/edit#slide=id.p
+[入力と出力](https://docs.google.com/presentation/d/10sk9roDXgZtG-Yfr_IrKSuEWlcb9BkLZwqJA_EwByvU/edit#slide=id.p)
 
 # chapters
 1. 
