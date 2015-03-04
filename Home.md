@@ -2,33 +2,33 @@
 * https://docs.google.com/presentation/d/10sk9roDXgZtG-Yfr_IrKSuEWlcb9BkLZwqJA_EwByvU/edit#slide=id.p
 
 # chapters
-1.
-2.
-3.
-4.
-5.
-6. [making a century (小町算)](https://docs.google.com/presentation/d/1R2kmyPVBjgoQ3v56DhFjqlUH1Y30UoJjO3u8enFCV7s/edit#slide=id.p)
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16. [The Boyer-Moore algorithm](https://docs.google.com/presentation/d/1LvgVcKjKG1-s5Xw7GpUuN_oIYr2M_SoyLzWMUGEO2-E/edit#slide=id.p)
-17. [The Knuth-Morris-Pratt algorithm](https://docs.google.com/presentation/d/1HxphsbXwZSYZHsU3GI1Fbjf8w5W9TRmBlmBDnNFj-A8/edit#slide=id.p)
-18.
-19. [A simple Sudoku solver (単純な数独ソルバー)](https://docs.google.com/presentation/d/1sZK7sdW2VpvMW70S5LJLWnbx1OTfP3HPcb4k3v4YafY/edit#slide=id.p)
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-27.
-28.
-29.
-30.
+1. 
+1. 
+1. 
+1. 
+1. 
+1. [making a century (小町算)](https://docs.google.com/presentation/d/1R2kmyPVBjgoQ3v56DhFjqlUH1Y30UoJjO3u8enFCV7s/edit#slide=id.p)
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. [The Boyer-Moore algorithm](https://docs.google.com/presentation/d/1LvgVcKjKG1-s5Xw7GpUuN_oIYr2M_SoyLzWMUGEO2-E/edit#slide=id.p)
+1. [The Knuth-Morris-Pratt algorithm](https://docs.google.com/presentation/d/1HxphsbXwZSYZHsU3GI1Fbjf8w5W9TRmBlmBDnNFj-A8/edit#slide=id.p)
+1. 
+1. [A simple Sudoku solver (単純な数独ソルバー)](https://docs.google.com/presentation/d/1sZK7sdW2VpvMW70S5LJLWnbx1OTfP3HPcb4k3v4YafY/edit#slide=id.p)
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
